@@ -1,0 +1,98 @@
+{
+  "schema_version": 1,
+  "source": [
+    {
+      "file": "data/urban/built-2000.tif",
+      "sha256": "f7c108ea0f288a5f7035b0b75bf43a0dc410355a65c03e515e803484a5a842b7",
+      "bytes": 416346
+    },
+    {
+      "file": "data/urban/built-2005.tif",
+      "sha256": "8308024abb721debb82efc6f417605178767b8b314306514d4a4924ae5ed65d9",
+      "bytes": 510038
+    },
+    {
+      "file": "data/urban/built-2010.tif",
+      "sha256": "94b81fd476e7601e5eb9592d339d99c7e1f48ee1bc37f73e124111b2915ddb73",
+      "bytes": 589542
+    },
+    {
+      "file": "data/urban/built-2015.tif",
+      "sha256": "f0d145a28a1b640cc04a3846a4d02c1027d3d6f728b5e7591acd754fc7f0d621",
+      "bytes": 700498
+    },
+    {
+      "file": "data/urban/built-2020.tif",
+      "sha256": "e9858faa0f68d6a61bae2755e9bf2a8d7a1c20ef7cc87fba9698740ccd8bfdab",
+      "bytes": 782214
+    },
+    {
+      "file": "data/urban/districts.geojson",
+      "sha256": "f252eed34db802234ffca0200d2b347df0faaee9f42bdf0eb16e5b3e29a56f10",
+      "bytes": 24314
+    }
+  ],
+  "epoch_definition": "GHSL historical product reference, fixed current district boundaries",
+  "grid_crs": "ESRI:54009",
+  "grid_shape": [
+    858,
+    874
+  ],
+  "reference_growth_threshold_m2": 300,
+  "valid_cells": 749892,
+  "cells_test": 112560,
+  "positive_cells_test": 6392,
+  "test_blocks": 152,
+  "training_cells_sampled": 36000,
+  "methods": {
+    "recent_growth_baseline": {
+      "average_precision": 0.15013696034248236,
+      "f1_at_validation_cutoff": 0.2001889848812095,
+      "f1_block_bootstrap_95": [
+        0.17483447081865758,
+        0.2297812591892755
+      ],
+      "validation_cutoff": 375.0,
+      "residual_rook_moran_i": 0.3476453462396915
+    },
+    "patch_cnn": {
+      "average_precision": 0.15449153389712844,
+      "f1_at_validation_cutoff": 0.21066870552255484,
+      "f1_block_bootstrap_95": [
+        0.17681807925606544,
+        0.24668412177870092
+      ],
+      "validation_cutoff": 0.9248255491256714,
+      "residual_rook_moran_i": 0.5505816132942077
+    },
+    "neighborhood_boosting": {
+      "average_precision": 0.14336800049230408,
+      "f1_at_validation_cutoff": 0.24495955571652783,
+      "f1_block_bootstrap_95": [
+        0.21814075371758154,
+        0.27502072761310187
+      ],
+      "validation_cutoff": 0.908874137776051,
+      "residual_rook_moran_i": 0.37519006749410533
+    }
+  },
+  "split": {
+    "train": [
+      2000,
+      2005,
+      2010
+    ],
+    "validation": [
+      2005,
+      2010,
+      2015
+    ],
+    "test": [
+      2010,
+      2015,
+      2020
+    ],
+    "block_size_pixels": 32,
+    "removed_border_pixels": 2
+  }
+}

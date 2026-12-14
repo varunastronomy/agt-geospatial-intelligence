@@ -1,0 +1,53 @@
+{
+  "bbox_epsg4326": [
+    77.2,
+    12.65,
+    77.95,
+    13.35
+  ],
+  "source": [
+    {
+      "file": "built-2000.zip",
+      "sha256": "977532cec09c45b5e325df6f56e6af0b38c0dbb2aa2c8847cdf8ada69078c67e",
+      "bytes": 13409410,
+      "url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/GHSL/GHS_BUILT_S_GLOBE_R2023A/GHS_BUILT_S_E2000_GLOBE_R2023A_54009_100/V1-0/tiles/GHS_BUILT_S_E2000_GLOBE_R2023A_54009_100_V1_0_R8_C26.zip"
+    },
+    {
+      "file": "built-2005.zip",
+      "sha256": "2fd796bf51a7415b7bbf5ffd76ca092e25d17e0395ffc37a8f05452e5797d7a4",
+      "bytes": 14900921,
+      "url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/GHSL/GHS_BUILT_S_GLOBE_R2023A/GHS_BUILT_S_E2005_GLOBE_R2023A_54009_100/V1-0/tiles/GHS_BUILT_S_E2005_GLOBE_R2023A_54009_100_V1_0_R8_C26.zip"
+    },
+    {
+      "file": "built-2010.zip",
+      "sha256": "a89a5fb88a061c8ee40e89aedf0c24574df78950c583e1d50740e0c422fe933f",
+      "bytes": 16405026,
+      "url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/GHSL/GHS_BUILT_S_GLOBE_R2023A/GHS_BUILT_S_E2010_GLOBE_R2023A_54009_100/V1-0/tiles/GHS_BUILT_S_E2010_GLOBE_R2023A_54009_100_V1_0_R8_C26.zip"
+    },
+    {
+      "file": "built-2015.zip",
+      "sha256": "3e29114f819aa0ab5dfe19f65fc95a1fbdb1a423963e3ac471bbc5a961784447",
+      "bytes": 18616040,
+      "url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/GHSL/GHS_BUILT_S_GLOBE_R2023A/GHS_BUILT_S_E2015_GLOBE_R2023A_54009_100/V1-0/tiles/GHS_BUILT_S_E2015_GLOBE_R2023A_54009_100_V1_0_R8_C26.zip"
+    },
+    {
+      "file": "built-2020.zip",
+      "sha256": "92df67ba1f1ad0daac54f4d2b0abaa0eb93df693c4df39869018e1d972038f93",
+      "bytes": 20429152,
+      "url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/GHSL/GHS_BUILT_S_GLOBE_R2023A/GHS_BUILT_S_E2020_GLOBE_R2023A_54009_100/V1-0/tiles/GHS_BUILT_S_E2020_GLOBE_R2023A_54009_100_V1_0_R8_C26.zip"
+    },
+    {
+      "file": "india-districts.geojson",
+      "sha256": "1aee76dd861fb9e04102c0a6f05ff221e0aaf141c9a0fc5f0ebed9e9d96c3700",
+      "bytes": 7690941,
+      "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/IND/ADM2/geoBoundaries-IND-ADM2_simplified.geojson"
+    }
+  ],
+  "boundary_license": "Open Data Commons Open Database License 1.0",
+  "boundary_year": "2021",
+  "boundary_metadata": {
+    "simplifiedGeometryGeoJSON": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/IND/ADM2/geoBoundaries-IND-ADM2_simplified.geojson",
+    "boundaryYearRepresented": "2021",
+    "boundaryLicense": "Open Data Commons Open Database License 1.0"
+  }
+}

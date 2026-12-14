@@ -1,0 +1,271 @@
+{
+  "schema_version": 1,
+  "frame": "124D_04854_171313",
+  "bounding_box_epsg4326": [
+    14.03,
+    40.74,
+    14.35,
+    40.95
+  ],
+  "archive": "https://gws-access.jasmin.ac.uk/public/nceo_geohazards/LiCSAR_products.public/124/124D_04854_171313/interferograms",
+  "source": [
+    {
+      "file": "data/insar/20230512_20230524.geo.unw.tif",
+      "sha256": "0bdef0da3288ec1d82bf05e25ab742b5a9845e524755ff3d68dad4111750673d",
+      "bytes": 2322
+    },
+    {
+      "file": "data/insar/20230512_20230524.geo.cc.tif",
+      "sha256": "2dbca0c57031602c22c8756893e782de9302b52202fefc60f01ba92163db0bdd",
+      "bytes": 1461
+    },
+    {
+      "file": "data/insar/20230524_20230617.geo.unw.tif",
+      "sha256": "0bdef0da3288ec1d82bf05e25ab742b5a9845e524755ff3d68dad4111750673d",
+      "bytes": 2322
+    },
+    {
+      "file": "data/insar/20230524_20230617.geo.cc.tif",
+      "sha256": "2dbca0c57031602c22c8756893e782de9302b52202fefc60f01ba92163db0bdd",
+      "bytes": 1461
+    },
+    {
+      "file": "data/insar/20230524_20230629.geo.unw.tif",
+      "sha256": "0bdef0da3288ec1d82bf05e25ab742b5a9845e524755ff3d68dad4111750673d",
+      "bytes": 2322
+    },
+    {
+      "file": "data/insar/20230524_20230629.geo.cc.tif",
+      "sha256": "2dbca0c57031602c22c8756893e782de9302b52202fefc60f01ba92163db0bdd",
+      "bytes": 1461
+    },
+    {
+      "file": "data/insar/20230617_20230629.geo.unw.tif",
+      "sha256": "30318214c4033ceb0a7d257a9bc60978d70aca91a1245f8681df1f9801e9999c",
+      "bytes": 144304
+    },
+    {
+      "file": "data/insar/20230617_20230629.geo.cc.tif",
+      "sha256": "7db9069e6efe90c814f4ecd6b283b8e39e40c44c55bcc93c0cafe3a0be69fba4",
+      "bytes": 91385
+    },
+    {
+      "file": "data/insar/20230629_20230711.geo.unw.tif",
+      "sha256": "a6b714f919913c2ae3b14f5d07a6922c51019c0fdb6bab4234e515f0589225e2",
+      "bytes": 141388
+    },
+    {
+      "file": "data/insar/20230629_20230711.geo.cc.tif",
+      "sha256": "785dc905e9f201674ca825d32fd00a93314fb16a116121c3feaba6066a7818cd",
+      "bytes": 91435
+    },
+    {
+      "file": "data/insar/20230629_20230723.geo.unw.tif",
+      "sha256": "3713c8e960b88c5ce63559f2edc853c09a63bedba5626cf1492e9dc4c9d7b1b4",
+      "bytes": 138862
+    },
+    {
+      "file": "data/insar/20230629_20230723.geo.cc.tif",
+      "sha256": "d5af1628ae19e0978f64b767707e64d03844a8ca8ef0e6b1ce72854cdceba656",
+      "bytes": 90635
+    },
+    {
+      "file": "data/insar/20230711_20230723.geo.unw.tif",
+      "sha256": "f069030c37e14500d47edf1ac529e5ab323844e5f3c64db039df0842d2299757",
+      "bytes": 147844
+    },
+    {
+      "file": "data/insar/20230711_20230723.geo.cc.tif",
+      "sha256": "fbb77dd53968799579a75320b68fea9d24d2d62f9a9bda0890dc629e86dc68ef",
+      "bytes": 92821
+    },
+    {
+      "file": "data/insar/20230711_20230804.geo.unw.tif",
+      "sha256": "d8c5c2ea068b9cd4d47c6b132d056f8a1aa622b6ad75cf8232b97ed874273c48",
+      "bytes": 144744
+    },
+    {
+      "file": "data/insar/20230711_20230804.geo.cc.tif",
+      "sha256": "6d81796d76af56dc3c47cba97cc66d3497f676e1017372cda8ebd6f9014f555f",
+      "bytes": 91993
+    },
+    {
+      "file": "data/insar/20230723_20230804.geo.unw.tif",
+      "sha256": "4f00a7c1c899450399d4dd8c8fad6f3bd050605f41820350efe3b3daf90a0a16",
+      "bytes": 142482
+    },
+    {
+      "file": "data/insar/20230723_20230804.geo.cc.tif",
+      "sha256": "df39f574d8188a63c49d0110ef063ff2b948dcdb5ede6429f4c0860f0a171504",
+      "bytes": 91899
+    },
+    {
+      "file": "data/insar/20230723_20230828.geo.unw.tif",
+      "sha256": "a7e07d6c79f3916880f97e99a23180366c9dbd35ab0d7d1de7830eb2f85f3dab",
+      "bytes": 141418
+    },
+    {
+      "file": "data/insar/20230723_20230828.geo.cc.tif",
+      "sha256": "0d4556db149a0601828ff08f1f741939cd4b2996b3c5bb92043ab7d415fb3b46",
+      "bytes": 92869
+    },
+    {
+      "file": "data/insar/20230804_20230816.geo.unw.tif",
+      "sha256": "8a410dbc161ad95c4b62a68ff53d0fca2e61322c004b6df943f6859279833b7a",
+      "bytes": 142028
+    },
+    {
+      "file": "data/insar/20230804_20230816.geo.cc.tif",
+      "sha256": "08ef5e5737a3693c5680c7904655e5b103898bf49f516bbed2bd42501d7f62c6",
+      "bytes": 90697
+    },
+    {
+      "file": "data/insar/20230804_20230828.geo.unw.tif",
+      "sha256": "6fdab6264660b620615b7f80592bfb2a64facd1317c81b08a8a0df190c37aae0",
+      "bytes": 139894
+    },
+    {
+      "file": "data/insar/20230804_20230828.geo.cc.tif",
+      "sha256": "8c1cd7e13c119f787ab79ecd1ff1842a2e3f9065a3acda111767220a98d184da",
+      "bytes": 91173
+    },
+    {
+      "file": "data/insar/20230804_20230909.geo.unw.tif",
+      "sha256": "cc679defb865299019667629b984cc1a7840e4a75c28937ba7e1d8edffff0060",
+      "bytes": 1460
+    },
+    {
+      "file": "data/insar/20230804_20230909.geo.cc.tif",
+      "sha256": "4c769238be575a0cdc60be74974cd99fd0d5e3565df98ed38623968384ab58cd",
+      "bytes": 2323
+    },
+    {
+      "file": "data/insar/20230816_20230828.geo.unw.tif",
+      "sha256": "9143d0a0acd3bc4915cdd8ddc605ba5c1c7f192a3d0a15a590bc713155226ebe",
+      "bytes": 139882
+    },
+    {
+      "file": "data/insar/20230816_20230828.geo.cc.tif",
+      "sha256": "f21eee2aa6c1d80cba3df8460ab043e6663fa17748b469f633ace1d78aa64ca6",
+      "bytes": 91555
+    },
+    {
+      "file": "data/insar/20230816_20230921.geo.unw.tif",
+      "sha256": "fb2f163819c78b01d275801bd951b5a316ff16f418697fec9c8deb9a267c413a",
+      "bytes": 139780
+    },
+    {
+      "file": "data/insar/20230816_20230921.geo.cc.tif",
+      "sha256": "6135d3a5dc3167d6a18ab1c32b0dff184a2ac055c557d8d21ae1d062e743dd2f",
+      "bytes": 89241
+    },
+    {
+      "file": "data/insar/20230828_20230909.geo.unw.tif",
+      "sha256": "970850a897cadcc2ada1df45a1b3bdaae99b6440e18dba5115c5d353f422d5b4",
+      "bytes": 137616
+    },
+    {
+      "file": "data/insar/20230828_20230909.geo.cc.tif",
+      "sha256": "2887af231da38302b4c6637b86f1a27ac14249ad859e954b4958389c31d0f216",
+      "bytes": 91545
+    },
+    {
+      "file": "data/insar/20230828_20230921.geo.unw.tif",
+      "sha256": "ddbcfcffeae5348fc0ba9f27c5495b997ea89d965a0d346d9cb258353bb78d6b",
+      "bytes": 138582
+    },
+    {
+      "file": "data/insar/20230828_20230921.geo.cc.tif",
+      "sha256": "74aed7a552bbb27c21e02d612967cfd5b83e1f15591d596c9bdfd97826161018",
+      "bytes": 89221
+    },
+    {
+      "file": "data/insar/20230828_20231003.geo.unw.tif",
+      "sha256": "f0e05ef466a7f4584f2b6176e2604c063d4ee3c92df4a07440d88e314f57a4b4",
+      "bytes": 135386
+    },
+    {
+      "file": "data/insar/20230828_20231003.geo.cc.tif",
+      "sha256": "f7253038109b006bfcb35bc65737162b7dd5067b3905c33e1cf23f37494294f5",
+      "bytes": 91801
+    },
+    {
+      "file": "data/insar/20230909_20230921.geo.unw.tif",
+      "sha256": "9c686f92443cfb474e1e71d4ee5dd5c2c05f93222d4ea23758953a63ca262160",
+      "bytes": 143832
+    },
+    {
+      "file": "data/insar/20230909_20230921.geo.cc.tif",
+      "sha256": "1720e49c010fbfc60d250af8b905ec324678c990a8703c7d6f453505fd75acaf",
+      "bytes": 89573
+    },
+    {
+      "file": "data/insar/20230909_20231015.geo.unw.tif",
+      "sha256": "c5a127f952c5f37997ba6c6cde3e1dbb99f9e4533b129078ec708b549c4a22a8",
+      "bytes": 137944
+    },
+    {
+      "file": "data/insar/20230909_20231015.geo.cc.tif",
+      "sha256": "382dbcf60bc62ce3deaa9ca17f657b7d514af34e90ff3ed3f22259a07f6294c4",
+      "bytes": 91457
+    }
+  ],
+  "missing_selected_pairs": [],
+  "excluded_for_unusable_aoi_coverage": [
+    "20230512_20230524",
+    "20230524_20230617",
+    "20230524_20230629",
+    "20230804_20230909"
+  ],
+  "acquisitions": [
+    "2023-06-17",
+    "2023-06-29",
+    "2023-07-11",
+    "2023-07-23",
+    "2023-08-04",
+    "2023-08-16",
+    "2023-08-28",
+    "2023-09-09",
+    "2023-09-21",
+    "2023-10-03",
+    "2023-10-15"
+  ],
+  "train_edges": [
+    "20230617_20230629",
+    "20230629_20230711",
+    "20230711_20230723",
+    "20230723_20230804",
+    "20230723_20230828",
+    "20230804_20230816",
+    "20230816_20230828",
+    "20230816_20230921",
+    "20230828_20230909",
+    "20230828_20230921",
+    "20230828_20231003",
+    "20230909_20230921",
+    "20230909_20231015"
+  ],
+  "test_edges": [
+    "20230629_20230723",
+    "20230711_20230804",
+    "20230804_20230828"
+  ],
+  "reference_pixels": 195,
+  "coherent_candidate_pixels": 15955,
+  "minimum_edge_coherence": 0.2,
+  "minimum_mean_coherence": 0.55,
+  "heldout_edge_errors": {
+    "constant_los_velocity": {
+      "edge_pixel_samples": 47841,
+      "mae_mm": 9.391608671230852,
+      "rmse_mm": 14.072301615548051,
+      "median_abs_mm": 6.3100304482115614
+    },
+    "weighted_epoch_inversion": {
+      "edge_pixel_samples": 47841,
+      "mae_mm": 0.48774093386159845,
+      "rmse_mm": 4.8082862986701,
+      "median_abs_mm": 0.20360807096332767
+    }
+  }
+}

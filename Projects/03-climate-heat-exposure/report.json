@@ -1,0 +1,144 @@
+{
+  "schema_version": 1,
+  "source": [
+    {
+      "file": "data/climate/era5-land-tmax.nc",
+      "sha256": "0a625f2e448cef60373097fc6b879af07e215928f9b5f3243f49126b039a8d02",
+      "bytes": 312366
+    },
+    {
+      "file": "data/climate/population-2020.tif",
+      "sha256": "0f5718fdc540f5ae3b2fc65dff67a1c68e5116ec567445fdcd2ec3aa2ccbcfbf",
+      "bytes": 32529
+    },
+    {
+      "file": "data/climate/districts.geojson",
+      "sha256": "cfdf2e6843884d866b80a5e8c8fc15848daf860703abc647ae715dd31927c1a9",
+      "bytes": 24920
+    }
+  ],
+  "baseline_years": [
+    2000,
+    2019
+  ],
+  "recent_years": [
+    2020,
+    2025
+  ],
+  "months": [
+    3,
+    4,
+    5
+  ],
+  "alternative_absolute_threshold_c": 35.0,
+  "climate_sample_points": 15,
+  "n_days": 2392,
+  "sampling_spacing_degrees": 0.2,
+  "population_reference_year": 2020,
+  "districts": [
+    {
+      "district": "Dharmapuri",
+      "population_2020_modelled": 30106.53191357851,
+      "climate_cells": 1,
+      "pop_pixels": 58,
+      "mean_hot_days_per_person_baseline": 9.15,
+      "mean_hot_days_per_person_recent": 7.833333333333333,
+      "difference_hot_days": -1.3166666666666673,
+      "interval_low": -8.000833333333333,
+      "interval_high": 6.952083333333332,
+      "baseline_days_at_least_35c": 23.05,
+      "recent_days_at_least_35c": 18.0
+    },
+    {
+      "district": "Krishnagiri",
+      "population_2020_modelled": 864423.3100820892,
+      "climate_cells": 5,
+      "pop_pixels": 1678,
+      "mean_hot_days_per_person_baseline": 8.465293082354926,
+      "mean_hot_days_per_person_recent": 6.789634117805375,
+      "difference_hot_days": -1.6756589645495508,
+      "interval_low": -8.723639479750066,
+      "interval_high": 7.191302567953465,
+      "baseline_days_at_least_35c": 10.315657059016427,
+      "recent_days_at_least_35c": 8.026746115185993
+    },
+    {
+      "district": "Mandya",
+      "population_2020_modelled": 9453.417737007141,
+      "climate_cells": 1,
+      "pop_pixels": 37,
+      "mean_hot_days_per_person_baseline": 8.7,
+      "mean_hot_days_per_person_recent": 9.666666666666666,
+      "difference_hot_days": 0.9666666666666668,
+      "interval_low": -6.968333333333334,
+      "interval_high": 11.352499999999997,
+      "baseline_days_at_least_35c": 32.25,
+      "recent_days_at_least_35c": 25.333333333333332
+    },
+    {
+      "district": "Ramanagara",
+      "population_2020_modelled": 982625.7302020825,
+      "climate_cells": 8,
+      "pop_pixels": 2480,
+      "mean_hot_days_per_person_baseline": 8.753865519968262,
+      "mean_hot_days_per_person_recent": 7.873826891017505,
+      "difference_hot_days": -0.8800386289507562,
+      "interval_low": -8.516253420835902,
+      "interval_high": 9.454673347452218,
+      "baseline_days_at_least_35c": 20.6931436128486,
+      "recent_days_at_least_35c": 16.04207095467455
+    },
+    {
+      "district": "Bangalore",
+      "population_2020_modelled": 12693559.717391998,
+      "climate_cells": 8,
+      "pop_pixels": 1678,
+      "mean_hot_days_per_person_baseline": 8.78641551553323,
+      "mean_hot_days_per_person_recent": 7.751649612913103,
+      "difference_hot_days": -1.0347659026201272,
+      "interval_low": -9.37904469603957,
+      "interval_high": 9.125447186610417,
+      "baseline_days_at_least_35c": 5.556947761060219,
+      "recent_days_at_least_35c": 5.958688501178244
+    },
+    {
+      "district": "Bangalore Rural",
+      "population_2020_modelled": 314043.6333113909,
+      "climate_cells": 4,
+      "pop_pixels": 404,
+      "mean_hot_days_per_person_baseline": 8.393960592222541,
+      "mean_hot_days_per_person_recent": 7.139060848868656,
+      "difference_hot_days": -1.254899743353885,
+      "interval_low": -9.053034326448891,
+      "interval_high": 9.010481453814048,
+      "baseline_days_at_least_35c": 8.413149376184274,
+      "recent_days_at_least_35c": 7.141619353396886
+    },
+    {
+      "district": "Kolar",
+      "population_2020_modelled": 276985.79196704924,
+      "climate_cells": 4,
+      "pop_pixels": 743,
+      "mean_hot_days_per_person_baseline": 8.78714220011671,
+      "mean_hot_days_per_person_recent": 6.833333333333333,
+      "difference_hot_days": -1.953808866783377,
+      "interval_low": -9.35059286359036,
+      "interval_high": 7.278568872990372,
+      "baseline_days_at_least_35c": 9.041997438089691,
+      "recent_days_at_least_35c": 6.979078425342995
+    },
+    {
+      "district": "Tumkur",
+      "population_2020_modelled": 23668.46384692192,
+      "climate_cells": 2,
+      "pop_pixels": 125,
+      "mean_hot_days_per_person_baseline": 8.712481242975397,
+      "mean_hot_days_per_person_recent": 8.218734369146164,
+      "difference_hot_days": -0.49374687382923277,
+      "interval_low": -8.947762294821114,
+      "interval_high": 10.674068989256327,
+      "baseline_days_at_least_35c": 6.727673170244583,
+      "recent_days_at_least_35c": 7.664238347105649
+    }
+  ]
+}

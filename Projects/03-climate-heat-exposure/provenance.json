@@ -1,0 +1,50 @@
+{
+  "bbox_epsg4326": [
+    77.1,
+    12.500000000000002,
+    78.10000000000001,
+    13.1
+  ],
+  "weather": [
+    {
+      "file": "era-0.json",
+      "sha256": "c4d2520441e53ccb41fc57a4663bb4158c0a980db0d5859f594578aaa69e5761",
+      "bytes": 856154,
+      "url": "https://archive-api.open-meteo.com/v1/archive?latitude=12.6%2C12.6%2C12.6%2C12.6%2C12.6&longitude=77.2%2C77.4%2C77.6%2C77.8%2C78.0&start_date=2000-01-01&end_date=2025-12-31&daily=temperature_2m_max&models=era5_land&timezone=GMT",
+      "mutable_api_response": true
+    },
+    {
+      "file": "era-1.json",
+      "sha256": "0e00e7beb2721bbf15c8b3e1a5dddfd1d427afec5f454c028ed771a4923c6c88",
+      "bytes": 856155,
+      "url": "https://archive-api.open-meteo.com/v1/archive?latitude=12.8%2C12.8%2C12.8%2C12.8%2C12.8&longitude=77.2%2C77.4%2C77.6%2C77.8%2C78.0&start_date=2000-01-01&end_date=2025-12-31&daily=temperature_2m_max&models=era5_land&timezone=GMT",
+      "mutable_api_response": true
+    },
+    {
+      "file": "era-2.json",
+      "sha256": "70b0d3b02b6afabfd3ad3148299a7405add422cecef5e910c582ce0f8892c733",
+      "bytes": 856128,
+      "url": "https://archive-api.open-meteo.com/v1/archive?latitude=13.0%2C13.0%2C13.0%2C13.0%2C13.0&longitude=77.2%2C77.4%2C77.6%2C77.8%2C78.0&start_date=2000-01-01&end_date=2025-12-31&daily=temperature_2m_max&models=era5_land&timezone=GMT",
+      "mutable_api_response": true
+    }
+  ],
+  "population": {
+    "file": "pop-2020.zip",
+    "sha256": "564a6db833d6ec7bfbeee0b3659e2d5f7ee539b10575bbf5d3ddca02efb80e40",
+    "bytes": 4055929,
+    "url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/GHSL/GHS_POP_GLOBE_R2023A/GHS_POP_E2020_GLOBE_R2023A_54009_1000/V1-0/tiles/GHS_POP_E2020_GLOBE_R2023A_54009_1000_V1_0_R8_C26.zip"
+  },
+  "boundaries": {
+    "file": "india-districts.geojson",
+    "sha256": "1aee76dd861fb9e04102c0a6f05ff221e0aaf141c9a0fc5f0ebed9e9d96c3700",
+    "bytes": 7690941,
+    "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/IND/ADM2/geoBoundaries-IND-ADM2_simplified.geojson"
+  },
+  "boundary_license": "Open Data Commons Open Database License 1.0",
+  "boundary_year": "2021",
+  "boundary_metadata": {
+    "simplifiedGeometryGeoJSON": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/IND/ADM2/geoBoundaries-IND-ADM2_simplified.geojson",
+    "boundaryYearRepresented": "2021",
+    "boundaryLicense": "Open Data Commons Open Database License 1.0"
+  }
+}
